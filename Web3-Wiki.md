@@ -55,3 +55,10 @@ For the Navbar, almost done, just need to fill out the link we need
 0930 (driver: carlos  navigator: joanne)
 
 Fix css issues in cards. 
+
+1006 (driver: joanne  navigator: Jax)
+
+Discard the previous design of the JumbotronStuff
+Decide to use the flexbox to show the Jumbotron
+Still working on the presentation of flexbox.
+
