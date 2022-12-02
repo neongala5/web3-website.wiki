@@ -97,4 +97,19 @@ Results:
 We tried one website to measure the mobile speeds. We will continue to find different tools to measure this speed more accurately, but here are our initial results using one tool:
 ![compare](https://user-images.githubusercontent.com/91646589/198682811-5e90cbac-349b-4502-82b0-8535cfbf4fd0.JPG)
 
+11/11 notes: We were instructed not to do anything this week.
+
+
+--------The next wiki entries come from our own project:---------
+
+11/18 notes:
+It was decided to go back to using our once abandoned code for the demo. Automated tests are needed.
+
+11/25 notes:
+It was decided to use python with selenium for our tests. However we have not figured out how to do that yet. 
+
+12/1 notes: Finished pushing up automated tests and tagged the master branch as our final submission
+
+
+
 
