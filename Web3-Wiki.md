@@ -63,7 +63,7 @@ Decide to use the flexbox to show the Jumbotron
 Still working on the presentation of flexbox.
 
 
-The next few wiki entries come from working what we forked from iamjoel:
+--------The next few wiki entries come from working what we forked from iamjoel:---------
 
 10/18 notes:
 Driver: Jax  Navigator: Carlos
