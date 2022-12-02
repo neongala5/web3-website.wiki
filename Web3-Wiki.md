@@ -1,6 +1,3 @@
-9/23 notes
-
-
 09.06 
 
 1. Missing a resource, the drop-down is: Twitter, medium 
